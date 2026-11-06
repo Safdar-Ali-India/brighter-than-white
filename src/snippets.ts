@@ -1,0 +1,38 @@
+// The exact code that is shown to the user AND injected into the page,
+// so what you copy is what you see.
+
+export const SWATCH_FILE = "brighter-than-white-swatch-7.5x.jpg";
+
+export const HDR_CLASS = "btw-glow-text";
+export const PLAIN_CLASS = "plain-text";
+
+export const HDR_CSS = `.${HDR_CLASS} {
+  color: #fff; /* SDR fallback */
+}
+
+@media (dynamic-range: high) {
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .${HDR_CLASS} {
+      background: url("${SWATCH_FILE}") center / cover;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+}`;
+
+export const PLAIN_CSS = `.${PLAIN_CLASS} {
+  color: #fff;
+}`;
+
+/**
+ * The one <style> element the page injects. public/_headers allows it by hash, so
+ * this exact string (and nothing else) is what the Content-Security-Policy trusts.
+ */
+export const PAGE_CSS = `${HDR_CSS}\n\n${PLAIN_CSS}`;
+
+const escapeHtml = (value: string) =>
+  value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+export const htmlFor = (className: string, text: string) =>
+  `<p class="${className}">${escapeHtml(text.trim() || "Your text")}</p>`;
