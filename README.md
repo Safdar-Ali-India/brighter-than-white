@@ -10,7 +10,7 @@ Make colors brighter than white on HDR screens, in the browser, with no backend:
 Everything, including the JPEG encoder, the gain-map container and the ICC profile, runs
 in TypeScript inside a Web Worker. Nothing is uploaded anywhere.
 
-Based on [hdr-glow](https://github.com/KonstantinBeregovoy/hdr-glow) (MIT).
+Forked from [hdr-glow](https://github.com/KonstantinBeregovoy/hdr-glow) under the MIT license.
 
 ```bash
 npm install
