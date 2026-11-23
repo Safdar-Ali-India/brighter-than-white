@@ -7,8 +7,17 @@ import { MAX_SIDE } from "./tool/protocol";
 
 export const SITE_URL = "https://safdar-ali-india.github.io/brighter-than-white";
 export const GITHUB_URL = "https://github.com/Safdar-Ali-India/brighter-than-white";
+export const PORTFOLIO_URL = "https://safdarali.in/";
 export const PROFILE_URL = "https://github.com/Safdar-Ali-India";
-export const AUTHOR = "Safdar-Ali-India";
+export const LINKEDIN_URL = "https://www.linkedin.com/in/safdarali25/";
+export const YOUTUBE_URL = "https://www.youtube.com/@safdarali_";
+export const X_URL = "https://twitter.com/safdarali___";
+export const EMAIL = "00alisafdar@gmail.com";
+export const AUTHOR = "Safdar Ali";
+export const AUTHOR_HANDLE = "@safdarali";
+export const AUTHOR_LOCATION = "Bengaluru, India";
+export const AUTHOR_TAGLINE =
+  "Next.js & React developer — Frontend UI at Cube. Building tools that ship in the browser.";
 
 export const SUMMARY =
   "Make colors brighter than white on HDR screens, entirely in the browser. Upload a logo, pick the colors that should glow, and download an HDR JPEG or a PQ JPEG for LinkedIn.";
@@ -64,6 +73,42 @@ export const SWATCH_NOTE_LEAD = "Needs the swatch image next to your CSS:";
 export const swatchNoteTail = `(3 KB, up to ${MAX_BOOST}× brighter than #fff). Use it for headlines and accents, not paragraphs.`;
 export const SWATCH_HINT =
   "This tiny image is what the CSS above cuts the letters out of. Lower the strength for a subtler glow.";
+
+export const DETECT_TITLE = "Detect HDR";
+export const DETECT_LEDE =
+  "The line under the title at the top of this page already tells you whether your screen and browser show HDR. To do the same on your own site, ask the browser.";
+export const DETECT_SCREEN_TITLE = "Check your screen";
+export const DETECT_SCREEN = [
+  "macOS: System Settings, Displays, turn on High Dynamic Range if your display offers it.",
+  "Windows: Settings, System, Display, turn on Use HDR.",
+  "Open this page in Chrome 137+ or Safari 26 and read the status line at the top.",
+];
+export const DETECT_CSS_TITLE = "In CSS";
+export const DETECT_CSS_LEDE =
+  "The dynamic-range media query matches when the screen the window is on can show HDR. Put the glow inside it and leave a plain color outside.";
+export const DETECT_CSS = `.headline {
+  color: #fff; /* every screen */
+}
+
+@media (dynamic-range: high) {
+  .headline {
+    /* HDR screens only */
+  }
+}`;
+export const DETECT_JS_TITLE = "In JavaScript";
+export const DETECT_JS_LEDE =
+  "The same query works from script. Listen for changes, because the answer follows the window when you drag it to another display.";
+export const DETECT_JS = `const query = window.matchMedia("(dynamic-range: high)");
+
+function update() {
+  document.documentElement.classList.toggle("hdr", query.matches);
+}
+
+update();
+query.addEventListener("change", update); // fires when the window moves to another display`;
+export const DETECT_NOTE_TITLE = "What it does not tell you";
+export const DETECT_NOTE =
+  "The query reports the screen, not the browser. A browser that cannot draw HDR images still matches on an HDR screen. This page also checks the browser version (Chrome 137+ and Safari 26 show HDR today) before it calls the glow real.";
 
 export const HOW_TITLE = "How it works";
 export const HOW_IT_WORKS = [
@@ -162,6 +207,34 @@ ${PLAIN_TEXT_METHOD}.
 ${PLAIN_CSS}
 \`\`\`
 
+## ${DETECT_TITLE}
+
+${DETECT_LEDE}
+
+### ${DETECT_SCREEN_TITLE}
+
+${DETECT_SCREEN.map((item) => `- ${item}`).join("\n")}
+
+### ${DETECT_CSS_TITLE}
+
+${DETECT_CSS_LEDE}
+
+\`\`\`css
+${DETECT_CSS}
+\`\`\`
+
+### ${DETECT_JS_TITLE}
+
+${DETECT_JS_LEDE}
+
+\`\`\`js
+${DETECT_JS}
+\`\`\`
+
+### ${DETECT_NOTE_TITLE}
+
+${DETECT_NOTE}
+
 ## ${HOW_TITLE}
 
 ${steps}
@@ -170,7 +243,7 @@ ${steps}
 
 ${limits}
 
-Brighter Than White · © ${year} ${AUTHOR} · [GitHub](${GITHUB_URL}) · [Profile](${PROFILE_URL})
+Brighter Than White · © ${year} ${AUTHOR} · [Portfolio](${PORTFOLIO_URL}) · [LinkedIn](${LINKEDIN_URL}) · [GitHub](${GITHUB_URL})
 `;
 }
 
@@ -179,15 +252,16 @@ export function llmsTxt(): string {
 
 > ${SUMMARY}
 
-One page. The markdown version has the two JPEG formats, how the gain map works, the limits, and the CSS for glowing text.
+One page. The markdown version has the two JPEG formats, how the gain map works, Detect HDR, the limits, and the CSS for glowing text.
 
 ## Page
 
-- [brighter-than-white](${SITE_URL}/index.md): Formats, gain map, limits, and the CSS for glowing text
+- [brighter-than-white](${SITE_URL}/index.md): Formats, gain map, Detect HDR, limits, and the CSS for glowing text
 
 ## Optional
 
 - [Source code](${GITHUB_URL}): TypeScript JPEG encoder, gain-map container, and ICC profile
-- [Author on GitHub](${PROFILE_URL})
+- [Author portfolio](${PORTFOLIO_URL})
+- [Author on LinkedIn](${LINKEDIN_URL})
 `;
 }

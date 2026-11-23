@@ -1,5 +1,11 @@
 import { HDR_CLASS } from "./snippets";
-import { AUTHOR, GITHUB_URL, PROFILE_URL } from "./siteFacts";
+import {
+  AUTHOR,
+  GITHUB_URL,
+  LINKEDIN_URL,
+  PORTFOLIO_URL,
+  YOUTUBE_URL,
+} from "./siteFacts";
 
 const year = new Date().getFullYear();
 
@@ -8,8 +14,16 @@ export function Footer() {
     <footer className="footer">
       <p>
         <span className={`footer__mark ${HDR_CLASS}`}>Brighter Than White</span> · © {year} {AUTHOR} ·{" "}
-        <a href={PROFILE_URL} target="_blank" rel="noopener noreferrer">
-          Profile
+        <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">
+          Portfolio
+        </a>{" "}
+        ·{" "}
+        <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>{" "}
+        ·{" "}
+        <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer">
+          YouTube
         </a>{" "}
         ·{" "}
         <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">

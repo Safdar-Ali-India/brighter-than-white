@@ -2,13 +2,14 @@
 
 > Make colors brighter than white on HDR screens, entirely in the browser. Upload a logo, pick the colors that should glow, and download an HDR JPEG or a PQ JPEG for LinkedIn.
 
-One page. The markdown version has the two JPEG formats, how the gain map works, the limits, and the CSS for glowing text.
+One page. The markdown version has the two JPEG formats, how the gain map works, Detect HDR, the limits, and the CSS for glowing text.
 
 ## Page
 
-- [brighter-than-white](https://safdar-ali-india.github.io/brighter-than-white/index.md): Formats, gain map, limits, and the CSS for glowing text
+- [brighter-than-white](https://safdar-ali-india.github.io/brighter-than-white/index.md): Formats, gain map, Detect HDR, limits, and the CSS for glowing text
 
 ## Optional
 
 - [Source code](https://github.com/Safdar-Ali-India/brighter-than-white): TypeScript JPEG encoder, gain-map container, and ICC profile
-- [Author on GitHub](https://github.com/Safdar-Ali-India)
+- [Author portfolio](https://safdarali.in/)
+- [Author on LinkedIn](https://www.linkedin.com/in/safdarali25/)

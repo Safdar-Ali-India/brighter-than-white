@@ -1,3 +1,4 @@
+import { DetectHdr } from "./DetectHdr";
 import { Explainer } from "./Explainer";
 import { Features } from "./Features";
 import { Footer } from "./Footer";
@@ -8,6 +9,10 @@ import { TextExample } from "./TextExample";
 import { describeSupport, useHdrSupport } from "./useHdrDisplay";
 import { HDR_CLASS, HDR_CSS, PAGE_CSS, PLAIN_CLASS, PLAIN_CSS, SWATCH_FILE } from "./snippets";
 import {
+  AUTHOR,
+  AUTHOR_HANDLE,
+  AUTHOR_LOCATION,
+  AUTHOR_TAGLINE,
   DEFAULT_GLOW_TEXT,
   HDR_TEXT_METHOD,
   HDR_TEXT_TITLE,
@@ -16,6 +21,7 @@ import {
   HERO_CODE,
   PLAIN_TEXT_METHOD,
   PLAIN_TEXT_TITLE,
+  PORTFOLIO_URL,
   SWATCH_NOTE_LEAD,
   TEXT_AFTER,
   TEXT_BEFORE,
@@ -33,10 +39,20 @@ export function App() {
 
       <main className="page">
         <header className="intro">
+          <p className="intro__byline">
+            <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">
+              {AUTHOR}
+            </a>
+            <span aria-hidden="true"> · </span>
+            <span>
+              {AUTHOR_HANDLE} · {AUTHOR_LOCATION}
+            </span>
+          </p>
           <h1 className={HDR_CLASS}>Brighter Than White</h1>
           <p>
             {HERO_BEFORE} <code>{HERO_CODE}</code>. {HERO_AFTER}
           </p>
+          <p className="intro__tagline">{AUTHOR_TAGLINE}</p>
           <p className="status" data-hdr={support.live}>
             {describeSupport(support)}
           </p>
@@ -86,6 +102,8 @@ export function App() {
             defaultText={DEFAULT_GLOW_TEXT}
           />
         </section>
+
+        <DetectHdr />
 
         <Explainer />
       </main>
