@@ -126,7 +126,7 @@ export const HOW_IT_WORKS = [
   },
   {
     title: "Where it runs.",
-    body: "In this tab. The encoder is written from scratch in TypeScript, and no image leaves your device.",
+    body: "In this tab. The encoder runs entirely in TypeScript in a Web Worker, and no image leaves your device.",
   },
 ];
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#060919"/>
+  <rect x="430" y="120" width="340" height="240" rx="28" fill="none" stroke="#ffffff" stroke-width="14"/>
+  <path d="M520 240 L580 300 L700 180" fill="none" stroke="#b7fafc" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="450" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">ReviewMate</text>
+  <text x="600" y="510" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#86d7da">AI code review for VS Code</text>
+</svg>
