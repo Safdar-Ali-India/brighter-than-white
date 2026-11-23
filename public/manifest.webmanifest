@@ -1,6 +1,6 @@
 {
   "name": "Brighter Than White",
-  "short_name": "BTW",
+  "short_name": "Brighter",
   "description": "Make colors brighter than white on HDR screens, entirely in the browser.",
   "start_url": "/",
   "display": "standalone",
