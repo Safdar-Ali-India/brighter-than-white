@@ -11,7 +11,7 @@ const LINKS = [
 
 export function Nav() {
   return (
-    <nav className="nav" aria-label="Page sections">
+    <nav className="nav" aria-label="Jump to page sections">
       {LINKS.map((link) => (
         <a key={link.href} href={link.href}>
           {link.label}
