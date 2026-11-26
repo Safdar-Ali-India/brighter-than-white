@@ -22,10 +22,10 @@ npm run build      # type check + production build in dist/
 
 ## Scripts
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Local app on port 5180 |
-| `npm run check` | Unit tests |
+| Command         | What it does                 |
+| --------------- | ---------------------------- |
+| `npm run dev`   | Local app on port 5180       |
+| `npm run check` | Unit tests                   |
 | `npm run build` | Typecheck + production build |
 
 CI runs lint, format:check, check and build on every pull request. Node 22 (see `.nvmrc`).
