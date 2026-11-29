@@ -17,7 +17,7 @@ export const AUTHOR = "Safdar Ali";
 export const AUTHOR_HANDLE = "@safdarali";
 export const AUTHOR_LOCATION = "Bengaluru, India";
 export const AUTHOR_TAGLINE =
-  "Next.js & React developer — Frontend UI at Cube. Building tools that ship in the browser.";
+  "Next.js & React developer in Bengaluru. Building browser-first tools for product teams.";
 
 export const SUMMARY =
   "Make colors brighter than white on HDR screens, entirely in the browser. Upload a logo, pick the colors that should glow, and download an HDR JPEG or a PQ JPEG for LinkedIn.";
