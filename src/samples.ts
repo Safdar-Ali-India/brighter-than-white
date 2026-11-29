@@ -1,12 +1,11 @@
-// Real logos to try the tool with, bundled with the site so nothing is fetched
-// from outside it.
+// Demo logos bundled with the site so nothing is fetched from outside it.
 
-export type SampleId = "lighthouse" | "kbtech" | "arctic";
+export type SampleId = "framesnap" | "reviewmate" | "safdash";
 
 export const SAMPLES: { id: SampleId; label: string; url: string; type: string }[] = [
-  { id: "lighthouse", label: "Lighthouse", url: "/samples/lighthouse.jpg", type: "image/jpeg" },
-  { id: "kbtech", label: "KB Tech", url: "/samples/kbtech.jpg", type: "image/jpeg" },
-  { id: "arctic", label: "Arctic Solutions", url: "/samples/arctic.jpg", type: "image/jpeg" },
+  { id: "framesnap", label: "FrameSnap", url: "/samples/framesnap.svg", type: "image/svg+xml" },
+  { id: "reviewmate", label: "ReviewMate", url: "/samples/reviewmate.svg", type: "image/svg+xml" },
+  { id: "safdash", label: "SafDash", url: "/samples/safdash.svg", type: "image/svg+xml" },
 ];
 
 export async function makeSample(id: SampleId): Promise<File> {

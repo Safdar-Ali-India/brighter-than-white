@@ -349,7 +349,7 @@ test("suggest: white comes first even when a green covers more of the image, but
 });
 
 test("suggest: a metallic gradient (white fading to gray) offers several shades, not just white", () => {
-  // A silver logo like the sample lighthouse: a spread of grays from white down to mid-gray,
+  // A silver logo: a spread of grays from white down to mid-gray,
   // one band per suggestion slot so full coverage is actually reachable.
   const shades = [255, 230, 205, 185, 165].flatMap((v) =>
     Array.from({ length: 40 }, () => [v, v, v]),

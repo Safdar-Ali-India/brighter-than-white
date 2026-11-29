@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 # Brighter Than White
+Sitemap: https://safdar-ali-india.github.io/brighter-than-white/index.md

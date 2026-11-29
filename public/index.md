@@ -121,7 +121,7 @@ The query reports the screen, not the browser. A browser that cannot draw HDR im
 1. **Mask.** Each pixel gets a score from 0 to 255: how close it is to one of your colors.
 2. **Gain map.** The score is stored as a small grayscale layer inside the JPEG. HDR-aware viewers multiply the pixel by up to 7.5×; everyone else sees the normal picture.
 3. **LinkedIn.** A second file bakes the boost into the pixels (Rec.2100 PQ, SDR white at 203 nits) and labels it with a matching color profile.
-4. **Where it runs.** In this tab. The encoder is written from scratch in TypeScript, and no image leaves your device.
+4. **Where it runs.** In this tab. The encoder runs entirely in TypeScript in a Web Worker, and no image leaves your device.
 
 ## Known limits
 
