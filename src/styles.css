@@ -4,7 +4,7 @@
   --night: #060919;
   --panel: #0b1024;
   --line: #1c2547;
-  --mist: #8a93b5;
+  --mist: #9ca6ca;
   --paper: #c8cfe8;
   --focus: #86b4ff;
 
@@ -26,6 +26,15 @@ html {
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --line: #3d4d82;
+    --mist: #c2cae6;
+    --paper: #eef1fc;
+    --focus: #b3d0ff;
   }
 }
 
