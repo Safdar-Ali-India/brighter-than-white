@@ -37,7 +37,11 @@ export function App() {
       {/* The same CSS strings that are shown and copied below. */}
       <style>{PAGE_CSS}</style>
 
-      <main className="page">
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+
+      <main id="main-content" className="page" tabIndex={-1}>
         <header className="intro">
           <p className="intro__byline">
             <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">
