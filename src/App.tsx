@@ -57,7 +57,7 @@ export function App() {
             {HERO_BEFORE} <code>{HERO_CODE}</code>. {HERO_AFTER}
           </p>
           <p className="intro__tagline">{AUTHOR_TAGLINE}</p>
-          <p className="status" data-hdr={support.live}>
+          <p className="status" role="status" aria-live="polite" data-hdr={support.live}>
             {describeSupport(support)}
           </p>
         </header>
