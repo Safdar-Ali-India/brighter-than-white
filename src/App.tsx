@@ -37,7 +37,11 @@ export function App() {
       {/* The same CSS strings that are shown and copied below. */}
       <style>{PAGE_CSS}</style>
 
-      <main className="page">
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+
+      <main id="main-content" className="page" tabIndex={-1}>
         <header className="intro">
           <p className="intro__byline">
             <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer">
@@ -53,7 +57,7 @@ export function App() {
             {HERO_BEFORE} <code>{HERO_CODE}</code>. {HERO_AFTER}
           </p>
           <p className="intro__tagline">{AUTHOR_TAGLINE}</p>
-          <p className="status" data-hdr={support.live}>
+          <p className="status" aria-live="polite" data-hdr={support.live}>
             {describeSupport(support)}
           </p>
         </header>

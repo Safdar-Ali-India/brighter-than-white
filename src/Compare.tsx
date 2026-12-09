@@ -31,6 +31,7 @@ export function Compare({ aspect, before, after, beforeLabel, afterLabel, slider
         step="0.5"
         value={position}
         aria-label={sliderLabel}
+        aria-valuetext={`${Math.round(position)}% ${beforeLabel}, ${Math.round(100 - position)}% ${afterLabel}`}
         onChange={(event) => setPosition(Number(event.target.value))}
       />
     </div>
