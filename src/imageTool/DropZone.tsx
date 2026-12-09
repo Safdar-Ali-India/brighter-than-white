@@ -1,9 +1,10 @@
-import { useState, type DragEvent } from "react";
+import { useId, useState, type DragEvent } from "react";
 import { DROP_HINT } from "../siteFacts";
 
 type Props = { hasImage: boolean; onFile: (file: File) => void };
 
 export function DropZone({ hasImage, onFile }: Props) {
+  const hintId = useId();
   const [dragging, setDragging] = useState(false);
 
   const onDrop = (event: DragEvent<HTMLLabelElement>) => {
@@ -31,6 +32,7 @@ export function DropZone({ hasImage, onFile }: Props) {
           className="sr-only"
           type="file"
           accept="image/png,image/jpeg,image/webp,image/avif,image/svg+xml,.svg"
+          aria-describedby={hintId}
           onChange={(event) => {
             const file = event.target.files?.[0];
             if (file) onFile(file);
@@ -42,7 +44,9 @@ export function DropZone({ hasImage, onFile }: Props) {
             ? "Drag another image in, or click to browse"
             : "Drag a logo in, or click to browse"}
         </span>
-        <span className="drop__hint">{DROP_HINT}</span>
+        <span id={hintId} className="drop__hint">
+          {DROP_HINT}
+        </span>
       </label>
     </>
   );
